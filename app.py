@@ -1,0 +1,1 @@
+print("Hello welcome to my project Automated Packaged food label")
